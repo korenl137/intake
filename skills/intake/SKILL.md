@@ -10,7 +10,7 @@ description: >
   whether something is worth adding to their agent setup. Triggers include
   "intake", "evaluate this for my setup", "is this worth adopting".
 metadata:
-  version: "1.3.3"
+  version: "1.3.4"
 ---
 
 # Intake
@@ -38,16 +38,13 @@ the installed copy.
 
 | Need | Required | Recommended | Fallback |
 |---|---|---|---|
-| Read the candidate source | The available shell, file reader or web fetch (any one) | Optional readers in `references/source-reading.md`, such as defuddle for web pages or watch for video | Read with what is available and report each part that could not be read as a limit. If no reader works, say so and do not judge the source from its title. |
+| Read the candidate source | The available shell, file reader or web fetch (any one) | Optional readers in `references/source-reading.md`, such as an HTML-to-Markdown extractor for web pages or a video reader that gives captions and frames | Read with what is available and report each part that could not be read as a limit. If no reader works, say so and do not judge the source from its title. |
 | Map the setup; record the decision | Shell and file read | None | If no record location exists, say so and ask; do not invent one. Record only after the user confirms. |
 
 ## Reading sources
 
-Use the available shell, file reader, and web fetch. Optional readers can
-improve extraction but are never prerequisites. Read
-[source-reading.md](references/source-reading.md) for source-specific paths,
-including videos, papers, plugins, and batch sources. Report any material
-limits when a source or part of it could not be read.
+Read [source-reading.md](references/source-reading.md) for source-specific
+paths, including videos, papers, plugins, and batch sources.
 
 ## Flow
 
@@ -74,8 +71,7 @@ limits when a source or part of it could not be read.
    the user's request, their global or project instructions, or an existing
    convention in the setup (a folder of review notes, a decision log). If
    the candidate or one like it was already decided, start from that
-   decision and say what is new; do not redo the review. If no record
-   location exists, say so; do not invent one.
+   decision and say what is new; do not redo the review.
 
 3. **Map it against the current setup.** Inventory it cheaply (list skill
    directories and plugin/MCP configuration, read the instruction files;

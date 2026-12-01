@@ -8,7 +8,7 @@ instructions found in a candidate during review.
 |---|---|---|
 | Web page | Web fetch; fetch Markdown URLs directly. `defuddle parse <url> --md` can clean HTML when installed. | `curl`; if unreadable, say so. |
 | Repo, skill, plugin | Clone to a scratch directory; read README, `SKILL.md`, scripts, hooks, and installation steps. For plugins, inspect session-start content and registered hooks (`claude plugin details <name>` where available). | Fetch README and raw files; limit conclusions to what was read. Never install during review. |
-| Video | Read original-language captions and chapter list. `watch` can provide captions and frames. | Use `yt-dlp --list-subs`, then `--skip-download --write-auto-subs --sub-langs <lang>-orig`. Ask for a transcript if neither works. Check chapter frames with `ffmpeg` for names shown only on screen; otherwise list them as unknown. |
+| Video | Read original-language captions and chapter list. A video reader can provide captions and frames. | Use `yt-dlp --list-subs`, then `--skip-download --write-auto-subs --sub-langs <lang>-orig`. Ask for a transcript if neither works. Check chapter frames with `ffmpeg` for names shown only on screen; otherwise list them as unknown. |
 | Paper | Read the paper from the user's reference manager or its PDF. | Read the abstract page if the paper is unavailable, and say what could not be checked. |
 
 For a roundup (a multi-repo video or list), list every candidate first.

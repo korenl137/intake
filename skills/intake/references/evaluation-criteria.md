@@ -37,12 +37,6 @@ passes into an existing instruction.
 If the candidate would be used rarely, CONDITIONAL for that task is usually
 enough and no comparison is needed.
 
-## Blocking findings
-
-An unresolved risk blocks ADOPT whatever the benefit: data leaving the
-machine without the user's choice, writes outside the candidate's own
-folder, secrets handled in the clear. Say which fix would unblock it.
-
 ## Evidence behind the conditions
 
 Checked 2026-11-16. "Read" means the page was opened; limits are the
@@ -56,5 +50,5 @@ limits of that source, not of the claim in general.
 | [Claude Code skills docs](https://code.claude.com/docs/en/skills) | Skill listing entries add to context every turn whether or not they are used. | Reported by a collector, not reread. |
 | [Persona study (arXiv 2311.10054)](https://arxiv.org/abs/2311.10054) | System-prompt personas did not improve accuracy over no persona across four model families. | Factual questions, not code; 2023-24 models. |
 
-Small differences from one run are noise. Retest after a model change,
+Retest after a model change,
 because a gain measured on one model may not hold on the next.
