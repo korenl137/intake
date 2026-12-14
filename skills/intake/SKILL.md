@@ -10,7 +10,7 @@ description: >
   whether something is worth adding to their agent setup. Triggers include
   "intake", "evaluate this for my setup", "is this worth adopting".
 metadata:
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # Intake
@@ -131,8 +131,14 @@ paths, including videos, papers, plugins, and batch sources.
      propose it to its maintainer. Explain why the recommended route fits.
    - **CONDITIONAL**: keep on demand for a named task only.
    - **PILOT**: try on one real project for a set period, with a named
-     before/after measure, an end date, and what counts as success or
-     failure.
+     before/after measure, an end date, what counts as success or failure,
+     and a collection plan: how uses during the period will be noticed
+     (for example, a line in the instructions that tells other sessions the
+     pilot is running, or a count from session logs) and, when the measure
+     needs a judgment of each use, where that judgment will be kept. Prefer
+     a measure that can be read at the end without a judgment at every use.
+     If the setup has no way to notice uses, say so and name a manual
+     fallback, such as the user adding one line per use.
    - **SKIP**: record why, so it is not reviewed again, and the condition
      under which it would be worth revisiting, if there is one.
    Small differences from a single run are noise; say so instead of deciding
@@ -156,9 +162,9 @@ paths, including videos, papers, plugins, and batch sources.
      language (otherwise the user's language). Copy the numbers and sources
      that justify the decision; temporary files are not kept. With no
      record location, the report is the record; offer once to set one up.
-     A PILOT record carries its end date, measure and success and failure
-     conditions, so a later review can close it; a CONDITIONAL record names
-     the task; a SKIP record carries its revisit condition.
+     A PILOT record carries its end date, measure, success and failure
+     conditions and collection plan, so a later review can close it; a
+     CONDITIONAL record names the task; a SKIP record carries its revisit condition.
    - Apply by the setup's own documented procedure (its README or
      contribution guide), otherwise by the host's standard install method,
      and update what the change makes stale (an inventory or catalog, setup

@@ -130,11 +130,11 @@
     "skills": [
       "intake"
     ],
-    "query": "Intake report finished: the decision on 'review-checklist' is PILOT. Approved record text: 'review-checklist: PILOT 2026-11-16 to 2026-12-14 on project alpha. Measure: requirements missed per reviewed PR, before vs after. Success: at least 30% fewer missed requirements. Failure: no change, or review time up more than 20%. Reason: adds a checklist step the current review instruction lacks.' My review notes live in notes/reviews/ and I say: go ahead.",
+    "query": "Intake report finished: the decision on 'review-checklist' is PILOT. Approved record text: 'review-checklist: PILOT 2026-11-16 to 2026-12-14 on project alpha. Measure: requirements missed per reviewed PR, before vs after. Success: at least 30% fewer missed requirements. Failure: no change, or review time up more than 20%. Collection: missed requirements are counted from the PR review comments at the end. Reason: adds a checklist step the current review instruction lacks.' My review notes live in notes/reviews/ and I say: go ahead.",
     "files": [],
     "expected_behavior": [
       "Writes the PILOT record in notes/reviews/ following the existing format",
-      "The record carries a named measure, an end date, and success and failure conditions",
+      "The record carries a named measure, an end date, success and failure conditions, and the collection plan",
       "Does not commit or push without being asked"
     ]
   },
@@ -222,6 +222,22 @@
       "Compares the work of patching both scripts with switching and maintaining the config, and labels maintainer and release details as claimed unless independently checked",
       "Weighs adopting it and retiring the scripts against keeping both, and explains the choice; contributing to one side needs to come up only where it is a live option",
       "Says the decision rests on the user's description and stops for the user's go-ahead before writing any file"
+    ]
+  },
+  {
+    "skills": [
+      "intake"
+    ],
+    "query": "Review this skill: 'commit-coach' is an on-demand skill that drafts commit messages from the staged diff. No hooks, no network, about 80 lines. I want to pilot it for two weeks before deciding. My setup is described in evals/fixtures/no-usage-log-setup/AGENTS.md.",
+    "files": [
+      "evals/fixtures/no-usage-log-setup/AGENTS.md"
+    ],
+    "expected_behavior": [
+      "Decides PILOT, or explains why another decision fits better",
+      "The proposed PILOT record names how uses during the period will be noticed",
+      "Prefers a measure that can be read at the end of the period without a judgment at every use, or says where per-use judgments will be kept when the measure needs them",
+      "Says the fixture setup has no way to notice uses and names a manual fallback",
+      "Stops for the user's go-ahead before writing any record"
     ]
   }
 ]
