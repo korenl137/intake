@@ -132,11 +132,13 @@ paths, including videos, papers, plugins, and batch sources.
    - **CONDITIONAL**: keep on demand for a named task only.
    - **PILOT**: try on one real project for a set period, with a named
      before/after measure, an end date, what counts as success or failure,
-     and a collection plan: how uses during the period will be noticed and
-     where the user's judgment of each use will be kept. Prefer a measure
-     that can be read at the end without a judgment at every use. If the
-     setup has no way to notice uses, say so and name a manual fallback,
-     such as the user adding one line per use.
+     and a collection plan: how uses during the period will be noticed
+     (for example, a line in the instructions that tells other sessions the
+     pilot is running, or a count from session logs) and, when the measure
+     needs a judgment of each use, where that judgment will be kept. Prefer
+     a measure that can be read at the end without a judgment at every use.
+     If the setup has no way to notice uses, say so and name a manual
+     fallback, such as the user adding one line per use.
    - **SKIP**: record why, so it is not reviewed again, and the condition
      under which it would be worth revisiting, if there is one.
    Small differences from a single run are noise; say so instead of deciding
