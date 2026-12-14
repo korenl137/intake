@@ -13,7 +13,7 @@ gives one decision per candidate:
 | ADOPT | Install or add as-is |
 | MERGE | Take one idea into an existing skill or instruction, by a route that fits who maintains it ([step 5](skills/intake/SKILL.md#flow)); do not install |
 | CONDITIONAL | Keep on demand for a named task |
-| PILOT | Try on one project for a set period with a before/after measure |
+| PILOT | Try on one project for a set period with a before/after measure and a plan for noticing uses |
 | SKIP | Record why, and when it would be worth revisiting |
 
 It stops after the report. Nothing is installed, edited, or recorded until
