@@ -10,7 +10,7 @@ description: >
   whether something is worth adding to their agent setup. Triggers include
   "intake", "evaluate this for my setup", "is this worth adopting".
 metadata:
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 # Intake
@@ -18,7 +18,6 @@ metadata:
 ## Contents
 
 - Tools
-- Reading sources
 - Flow
 
 Decide whether an outside source makes the user's agent setup better, and
@@ -39,12 +38,7 @@ the installed copy.
 | Need | Required | Recommended | Fallback |
 |---|---|---|---|
 | Read the candidate source | The available shell, file reader or web fetch (any one) | Optional readers in `references/source-reading.md`, such as an HTML-to-Markdown extractor for web pages or a video reader that gives captions and frames | Read with what is available and report each part that could not be read as a limit. If no reader works, say so and do not judge the source from its title. |
-| Map the setup; record the decision | Shell and file read | None | If no record location exists, say so and ask; do not invent one. Record only after the user confirms. |
-
-## Reading sources
-
-Read [source-reading.md](references/source-reading.md) for source-specific
-paths, including videos, papers, plugins, and batch sources.
+| Map the setup; record the decision | Shell and file read | None | If no record location exists, the report is the record; offer once to set one up, and do not invent one. Record only after the user confirms. |
 
 ## Flow
 

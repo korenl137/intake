@@ -47,7 +47,7 @@ limits of that source, not of the claim in general.
 | [Evaluating AGENTS.md (arXiv 2602.11988)](https://arxiv.org/abs/2602.11988), abstract read | Context files do not generally improve task success and raise inference cost by over 20% on average; repository overviews were not helpful. | Abstract only; Python repositories. |
 | [Vercel agent evals](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals), read | Baseline 53%, a skill with default behavior 53%, with explicit instructions 79%, a docs index in AGENTS.md 100%; the skill was never invoked in 56% of cases. | One vendor, one framework; run counts not stated. |
 | [Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices), read | Build evaluations first, measure without the skill, and add only context the model does not already have. | Guidance, not a measurement. |
-| [Claude Code skills docs](https://code.claude.com/docs/en/skills) | Skill listing entries add to context every turn whether or not they are used. | Reported by a collector, not reread. |
+| [Claude Code skills docs](https://code.claude.com/docs/en/skills) | Skill listing entries add to context every turn whether or not they are used. | Checked against the docs on 2026-11-21. |
 | [Persona study (arXiv 2311.10054)](https://arxiv.org/abs/2311.10054) | System-prompt personas did not improve accuracy over no persona across four model families. | Factual questions, not code; 2023-24 models. |
 
 Retest after a model change,
