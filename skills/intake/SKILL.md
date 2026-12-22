@@ -10,7 +10,7 @@ description: >
   whether something is worth adding to their agent setup. Triggers include
   "intake", "evaluate this for my setup", "is this worth adopting".
 metadata:
-  version: "1.5.1"
+  version: "1.6.0"
 ---
 
 # Intake
@@ -97,7 +97,11 @@ the installed copy.
    - **Risk**: data sent off the machine, telemetry, writes outside its own
      folder (user-level hooks, repository files), conflicts with the user's
      instructions.
-   - **Fit**: which of the user's projects it serves, and how often.
+   - **Fit**: which of the user's projects it serves, and how often. Take
+     the tasks it would serve from the user's projects and records, not from
+     the candidate's pitch. When the user may not have known this kind of
+     help existed, never having asked for it is not evidence against it:
+     the rate of use is unknown, not low.
    - **Prerequisites here**: platform support, runtime versions, and whether
      a needed key is already configured (check that it exists; never print
      it).
@@ -114,7 +118,15 @@ the installed copy.
    hinges on fit, platform, or overlap instead, say so and skip the A/B: it
    would not change the answer.
 
-5. **Decide**, one per candidate:
+   When a fact only the user holds (whether there is someone to use it
+   with, whether a named task is planned) would change the decision, and
+   neither the request nor the records settle it, give no default: in the
+   step 6 report, give the checked facts, the question, and the decision
+   each answer leads to. Ask for the fact, not whether the user would like
+   or use the candidate. If every likely answer leads to the same decision,
+   decide without asking.
+
+5. **Decide**, one per candidate, except one waiting on a step 4 question:
    - **ADOPT**: install or add as-is.
    - **MERGE**: take one idea or line into an existing skill, instruction,
      or doc without installing the candidate. Choose the route by who
@@ -123,16 +135,28 @@ the installed copy.
      even if the user maintains it. For a change meant for
      the target's users, edit its source if the user maintains it, or
      propose it to its maintainer. Explain why the recommended route fits.
-   - **CONDITIONAL**: keep on demand for a named task only.
+   - **CONDITIONAL**: keep on demand for a named task only. Say what brings
+     it up when that task arrives: the user asking for it by name, or an
+     always-loaded listing entry or instruction line, whose cost counts as
+     overhead. A candidate left uninstalled has no listing entry. The
+     user's memory is not enough when they did not know this kind of help
+     existed or say they would forget it. If nothing would bring it up,
+     decide PILOT, or SKIP with that task as the revisit condition.
    - **PILOT**: try on one real project for a set period, with a named
      before/after measure, an end date, what counts as success or failure,
      and a collection plan: how uses during the period will be noticed
      (for example, a line in the instructions that tells other sessions the
      pilot is running, or a count from session logs) and, when the measure
-     needs a judgment of each use, where that judgment will be kept. Prefer
-     a measure that can be read at the end without a judgment at every use.
-     If the setup has no way to notice uses, say so and name a manual
-     fallback, such as the user adding one line per use.
+     needs a judgment of each use, where that judgment will be kept. If
+     the setup has no way to notice uses, say so and name a manual
+     fallback, such as the user adding one line per use. Take the measures
+     from the main reasons the decision stopped short of ADOPT, so that the
+     result settles them; count uses as success only when whether it gets
+     used is itself in question. Among measures that do this, prefer one
+     that can be read at the end without a judgment at every use. If the
+     user chose PILOT without saying why, take the reasons from step 4,
+     propose the terms, ask for the user's reasons in the same report, and
+     call the terms provisional until they answer.
    - **SKIP**: record why, so it is not reviewed again, and the condition
      under which it would be worth revisiting, if there is one.
    Small differences from a single run are noise; say so instead of deciding
@@ -140,8 +164,9 @@ the installed copy.
 
 6. **Report and stop.** Give the source, checked facts and unverified claims,
    overlap with the setup, one decision per candidate (none for a candidate
-   step 1 could not read), and the concrete files or installations proposed,
-   with the route each MERGE takes. Name any open question or test cost. Nothing is
+   step 1 could not read or one waiting on a step 4 question), and the
+   concrete files or installations proposed, with the route each MERGE
+   takes. Name any open question or test cost. Nothing is
    written (review record, the target skill or instruction, configuration,
    installs) until the user approves the named items. A go-ahead is explicit
    ("go ahead", "apply 1 only"). A follow-up question, a comment, or "bring
@@ -158,7 +183,8 @@ the installed copy.
      record location, the report is the record; offer once to set one up.
      A PILOT record carries its end date, measure, success and failure
      conditions and collection plan, so a later review can close it; a
-     CONDITIONAL record names the task; a SKIP record carries its revisit condition.
+     CONDITIONAL record names the task and what brings the candidate up; a
+     SKIP record carries its revisit condition.
    - Apply by the setup's own documented procedure (its README or
      contribution guide), otherwise by the host's standard install method,
      and update what the change makes stale (an inventory or catalog, setup
