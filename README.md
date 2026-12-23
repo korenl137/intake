@@ -6,14 +6,15 @@ agent setup, and bringing in only the part that is.
 
 The agent reads the source itself, separates the author's claims from facts
 it verified, compares the candidate with what your setup already has, and
-gives one decision per candidate:
+gives one decision per candidate, or asks first when the decision turns on a
+fact only you know:
 
 | Decision | Meaning |
 |---|---|
 | ADOPT | Install or add as-is |
 | MERGE | Take one idea into an existing skill or instruction, by a route that fits who maintains it ([step 5](skills/intake/SKILL.md#flow)); do not install |
-| CONDITIONAL | Keep on demand for a named task |
-| PILOT | Try on one project for a set period with a before/after measure and a plan for noticing uses |
+| CONDITIONAL | Keep on demand for a named task, and say what brings it up when that task arrives |
+| PILOT | Try on one project for a set period with a before/after measure that tests why it was not adopted outright, and a plan for noticing uses |
 | SKIP | Record why, and when it would be worth revisiting |
 
 It stops after the report. Nothing is installed, edited, or recorded until

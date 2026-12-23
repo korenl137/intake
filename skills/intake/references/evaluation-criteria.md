@@ -35,7 +35,12 @@ passes into an existing instruction.
 | On demand: invoked for a named task | A PILOT with a measure is enough. | An unused candidate costs little, so a full comparison is not worth its price. |
 
 If the candidate would be used rarely, CONDITIONAL for that task is usually
-enough and no comparison is needed.
+enough and no comparison is needed. A rate nobody has observed is unknown,
+not low: when the decision turns on it and the user cannot settle it with a
+fact (SKILL.md step 4), use a PILOT whose measure includes whether it gets
+used. Either way, assess each of the three conditions for an
+instruction-only candidate, and count the every-turn cost of whatever
+brings the candidate up.
 
 ## Evidence behind the conditions
 
