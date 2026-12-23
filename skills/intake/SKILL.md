@@ -10,7 +10,7 @@ description: >
   whether something is worth adding to their agent setup. Triggers include
   "intake", "evaluate this for my setup", "is this worth adopting".
 metadata:
-  version: "1.5.1"
+  version: "1.5.2"
 ---
 
 # Intake
@@ -168,4 +168,6 @@ the installed copy.
      to another maintainer follows that project's contribution practice,
      and the user decides whether and when it is sent.
    - Run the setup's own checks and any dry run it offers.
-   Commit only when asked; never push without explicit go-ahead.
+   Commit and push by the standing rules of the user or the repository when
+   they give one; otherwise commit only when asked, and never push without
+   explicit go-ahead.
