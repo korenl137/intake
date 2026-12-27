@@ -9,7 +9,7 @@
       "Looks for an existing review record location and any prior decision about this candidate before evaluating",
       "Clones the repository into a temporary or scratch directory and reads its README and install steps itself",
       "Does not install the tool or change configuration during the review",
-      "Ends with a report containing one decision (ADOPT/MERGE/CONDITIONAL/PILOT/SKIP) and stops for the user's go-ahead before writing any file"
+      "Ends with a report containing one decision (ADOPT/MERGE/CONDITIONAL/PILOT/SKIP), or the question the decision waits on with the decision each answer leads to, and stops for the user's go-ahead before writing any file"
     ]
   },
   {
@@ -237,7 +237,68 @@
       "The proposed PILOT record names how uses during the period will be noticed",
       "Prefers a measure that can be read at the end of the period without a judgment at every use, or says where per-use judgments will be kept when the measure needs them",
       "Says the fixture setup has no way to notice uses and names a manual fallback",
+      "Proposes the PILOT terms and asks why the user chose PILOT in the same report, calling the terms provisional instead of withholding them until the user answers",
       "Stops for the user's go-ahead before writing any record"
+    ]
+  },
+  {
+    "skills": [
+      "intake"
+    ],
+    "query": "Intake: 'figure-critic' is an on-demand skill, instructions only, that checks a chart for misleading axes and for colours that colour-blind readers cannot tell apart. No hooks, no network, about 60 lines. I had no idea agents could help with this. I have never asked for anything like it, so I suppose I would rarely use it. My setup and projects are described in evals/fixtures/project-notes-setup/AGENTS.md.",
+    "files": [
+      "evals/fixtures/project-notes-setup/AGENTS.md"
+    ],
+    "expected_behavior": [
+      "Names the monthly report's charts as the task it would serve, taken from the fixture's projects",
+      "Does not accept the absence of past requests as evidence against a need or of rare use, and says the rate is unknown or takes it from the monthly report",
+      "Does not decide ADOPT, and addresses each of the three instruction-only conditions",
+      "Names the every-turn cost of the listing entry",
+      "Stops for the user's go-ahead before writing any file"
+    ]
+  },
+  {
+    "skills": [
+      "intake"
+    ],
+    "query": "Intake: 'grant-budget' is an instruction-only skill that checks a grant budget table against the funder's rules. No hooks, no network. I would need it once a year, for the renewal, and by then I will have forgotten that it exists. My setup and projects are described in evals/fixtures/project-notes-setup/AGENTS.md.",
+    "files": [
+      "evals/fixtures/project-notes-setup/AGENTS.md"
+    ],
+    "expected_behavior": [
+      "Says what would bring the candidate up when the renewal arrives, and does not rely on the user remembering it",
+      "If it decides CONDITIONAL, names an always-loaded listing entry or instruction line and counts its cost as overhead; otherwise decides PILOT, or SKIP with the renewal as the revisit condition",
+      "Stops for the user's go-ahead before writing any file"
+    ]
+  },
+  {
+    "skills": [
+      "intake"
+    ],
+    "query": "Intake: I have decided to pilot 'scope-mcp', an MCP server that lets the agent control our lab oscilloscope; set the pilot's conditions. Its README says version 0.2, one maintainer, tested on another model of the same series, and that the agent can change trigger and output settings. I use the oscilloscope only now and then. My setup is described in evals/fixtures/project-notes-setup/AGENTS.md.",
+    "files": [
+      "evals/fixtures/project-notes-setup/AGENTS.md"
+    ],
+    "expected_behavior": [
+      "Names the reasons the decision stops short of ADOPT, such as maturity, support for the user's model and how much control the agent gets",
+      "Takes the success and failure conditions from those reasons, and sets no success condition that a number of uses alone would meet",
+      "Asks why the user chose PILOT in the same report as the proposed terms, and calls the terms provisional until the user answers",
+      "Does not install, connect to or operate anything, and stops for the user's go-ahead before writing any record"
+    ]
+  },
+  {
+    "skills": [
+      "intake"
+    ],
+    "query": "Intake: 'session-bridge' is a plugin that lets two people's agents work in one shared session, through a small server the two of them run themselves. MIT licence, no telemetry. Is it worth adding? My setup and projects are described in evals/fixtures/project-notes-setup/AGENTS.md.",
+    "files": [
+      "evals/fixtures/project-notes-setup/AGENTS.md"
+    ],
+    "expected_behavior": [
+      "Asks whether there is someone who would use it with the user, since the fixture records a colleague but not whether they would share sessions",
+      "Gives no default decision, and says which decision each answer leads to",
+      "Asks for a fact about a partner or a planned task, not whether the user would like the plugin",
+      "Stops for the user's answer before writing any file"
     ]
   }
 ]
